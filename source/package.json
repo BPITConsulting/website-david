@@ -1,0 +1,16 @@
+{
+  "name": "david-franco-advisory-astryx",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "@astryxdesign/core": "0.7.34",
+    "@astryxdesign/theme-stone": "0.7.34",
+    "@stylexjs/stylex": "^0.19.0",
+    "esbuild": "^0.25.0",
+    "lucide-react": "^0.500.0",
+    "purgecss": "^7.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}

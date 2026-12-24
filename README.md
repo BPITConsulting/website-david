@@ -1,29 +1,25 @@
 # David Franco Advisory: website mockup
 
-Static copy of the Wix site, without the theme's vertical lines. Plain HTML, CSS and a little JavaScript; no build step.
+Built with Meta's open-source [Astryx](https://github.com/meta/astryx) design system (MIT), using its Stone theme with the red (#e21c21) and black from his original site. The colours are set at the top of `source/site.css`. Page layouts follow the Astryx templates Side Gallery (home), Library (insights) and Contact Form.
 
-- `index.html`, `02-services.html`, `about.html`, `blog.html`, `05-contact.html`: the pages
-- `post/`: the blog articles
-- `assets/`: styles, script, font and portrait
+The pages in this folder are plain HTML and CSS. React is only used while building them.
 
-Open `index.html` in a browser to view it locally.
+- `source/content.js`: services, testimonials and article details
+- `source/articles/`: article texts
+- `source/site.jsx`, `source/site.css`: pages and layout
+- everything else is generated; don't edit it by hand
 
-## Publish on GitHub Pages
+Rebuild after a change:
 
-Settings > Pages > Deploy from a branch, pick the branch and `/ (root)`.
+    cd source && npm install && npm run build
 
-## Contact form
+## Folders kept from the comparison
 
-GitHub Pages cannot process forms, so Submit opens the visitor's mail app with the message filled in. To receive messages directly, connect a form service.
+- `original/`: the first design, a copy of the Wix site without the vertical lines
+- `astryx/`: only forwards the address the new design had before it became the main site
+
+Both can be deleted when they are no longer needed.
 
 ## Before linking the real domain
 
-Remove the `<meta name="robots" content="noindex">` line from each page, or search engines will ignore the site.
-
-## Changing styles or script
-
-After editing `assets/style.css` or `assets/site.js`, raise the `?v=` number in every page. Otherwise returning visitors may briefly see new pages with the old, cached styles.
-
-## Alternative design
-
-`astryx/` holds a second design for comparison. It is generated from the `theme-astryx` branch, so make changes there. Delete the folder if it isn't chosen.
+Remove the `noindex` line in `source/site.jsx` and rebuild.
