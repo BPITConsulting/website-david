@@ -2,7 +2,8 @@
 
 Static copy of the Wix site, without the theme's vertical lines. Plain HTML, CSS and a little JavaScript; no build step.
 
-- `index.html`, `02-services.html`, `about.html`: the pages
+- `index.html`, `02-services.html`, `about.html`, `blog.html`, `05-contact.html`: the pages
+- `post/`: the blog articles
 - `assets/`: styles, script, font and portrait
 
 Open `index.html` in a browser to view it locally.
@@ -10,6 +11,10 @@ Open `index.html` in a browser to view it locally.
 ## Publish on GitHub Pages
 
 Settings > Pages > Deploy from a branch, pick the branch and `/ (root)`.
+
+## Contact form
+
+GitHub Pages cannot process forms, so Submit opens the visitor's mail app with the message filled in. To receive messages directly, connect a form service.
 
 ## Before linking the real domain
 
