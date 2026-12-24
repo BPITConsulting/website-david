@@ -19,3 +19,7 @@ GitHub Pages cannot process forms, so Submit opens the visitor's mail app with t
 ## Before linking the real domain
 
 Remove the `<meta name="robots" content="noindex">` line from each page, or search engines will ignore the site.
+
+## Changing styles or script
+
+After editing `assets/style.css` or `assets/site.js`, raise the `?v=` number in every page. Otherwise returning visitors may briefly see new pages with the old, cached styles.
