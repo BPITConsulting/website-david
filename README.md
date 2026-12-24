@@ -1,6 +1,6 @@
 # David Franco Advisory: alternative design
 
-Second mockup, for comparison with the Wix lookalike on `main`. Built with Meta's open-source [Astryx](https://github.com/meta/astryx) design system (MIT), using its Stone theme. Page layouts follow the Astryx templates Side Gallery (home), Library (insights) and Contact Form.
+Second mockup, for comparison with the Wix lookalike on `main`. Built with Meta's open-source [Astryx](https://github.com/meta/astryx) design system (MIT), using its Stone theme with the red (#e21c21) and black from his business card. The colours are set at the top of `source/site.css`. Page layouts follow the Astryx templates Side Gallery (home), Library (insights) and Contact Form.
 
 The pages in this folder are plain HTML and CSS. React is only used while building them.
 

@@ -71,7 +71,7 @@ const ContactBand = ({base = ''}) => (
       <Heading level={2} className="h2">Navigating complexity.</Heading>
       <Text type="body" color="secondary">Strategy &amp; Risk advice to Boards and Senior Executives.</Text>
     </VStack>
-    <Button label="Contact" variant="primary" size="lg" href={`${base}05-contact.html`} endContent={<ArrowRight size={18} aria-hidden />} />
+    <Button label="Contact" variant="primary" size="lg" className="band-button" href={`${base}05-contact.html`} endContent={<ArrowRight size={18} aria-hidden />} />
   </section></MediaTheme></Wrap>
 );
 
@@ -81,7 +81,7 @@ const Home = () => <>
       <VStack gap={6}>
         <VStack gap={4}>
           <Eyebrow>Non-Life Specialty Insurance</Eyebrow>
-          <Heading level={1} type="display-1" className="display">Strategy&nbsp;&amp;&nbsp;Risk advice to Boards and Senior Executives.</Heading>
+          <Heading level={1} type="display-1" className="display"><em>Strategy&nbsp;&amp;&nbsp;Risk</em> advice to Boards and Senior Executives.</Heading>
           <Text type="large" color="secondary">Advising Boards and Executives on how to navigate a shifting landscape and turn complexity into opportunity.</Text>
         </VStack>
         <HStack gap={3} wrap="wrap">
@@ -112,10 +112,10 @@ const Home = () => <>
     </Grid>
   </Wrap>
 
-  <Wrap className="section"><Card variant="muted" padding={0}><div className="feature-quote">
+  <Wrap className="section"><MediaTheme mode="dark"><div className="feature-quote">
     <Quote q={QUOTES[0]} />
     <Button label="More testimonials" variant="secondary" href="about.html#testimonials" />
-  </div></Card></Wrap>
+  </div></MediaTheme></Wrap>
 
   <Wrap className="section">
     <SectionHead eyebrow="Latest thinking" title="Insights" action={<Button label="All insights" variant="ghost" href="blog.html" endContent={<ArrowRight size={16} aria-hidden />} />} />
@@ -215,7 +215,7 @@ const Shell = ({file, base, children}) => (
   <Theme theme={stoneTheme} mode="light"><div className="page">
     <a className="skip" href="#main">Skip to content</a>
     <header className="top"><Wrap className="bar">
-      <a className="logo" href={`${base}index.html`}>DF Advisory</a>
+      <a className="logo" href={`${base}index.html`}>DF ADVISORY</a>
       <button className="menu" type="button" aria-label="Menu" aria-controls="nav" aria-expanded="false"><Menu size={22} aria-hidden /></button>
       <nav id="nav" aria-label="Main">{NAV.map(([u, l]) => <a key={u} href={base + u} aria-current={u === file || (file.startsWith('post/') && u === 'blog.html') ? 'page' : undefined}>{l}</a>)}</nav>
     </Wrap></header>
