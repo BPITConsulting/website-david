@@ -23,3 +23,7 @@ Remove the `<meta name="robots" content="noindex">` line from each page, or sear
 ## Changing styles or script
 
 After editing `assets/style.css` or `assets/site.js`, raise the `?v=` number in every page. Otherwise returning visitors may briefly see new pages with the old, cached styles.
+
+## Alternative design
+
+`astryx/` holds a second design for comparison. It is generated from the `theme-astryx` branch, so make changes there. Delete the folder if it isn't chosen.
